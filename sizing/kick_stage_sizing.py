@@ -44,8 +44,8 @@ class Assumptions:
     thrust_nominal: float = 100.0   # N, low thrust to keep RCS small [decided, refine in P2]
 
     # Burn attitude control (cold-gas RCS)
-    cg_offset_m: float = 0.001      # lateral CG offset from thrust axis [assumed]
-    misalign_deg: float = 0.25      # nozzle thrust misalignment [assumed]
+    cg_offset_m: float = 0.0015     # after balancing (alignment budget)
+    misalign_deg: float = 0.18      # between ATS (~0.06 deg) and typical upper stage (0.25 deg)
     nozzle_to_cg_m: float = 0.30    # moment arm of misalignment [assumed]
     rcs_arm_m: float = 0.15         # RCS thruster moment arm [assumed]
     rcs_isp: float = 65.0           # s, nitrogen cold gas [assumed]
