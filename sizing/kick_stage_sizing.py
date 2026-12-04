@@ -57,7 +57,7 @@ class Assumptions:
         "deployer_ISIPOD_3U": 2.0,  # ISIPOD datasheet
         "thrust_structure": 0.8,    # [placeholder -> P4]
         "avionics_power_acs": 1.0,  # [placeholder]
-        "rcs_hardware": 1.984,        # 8x Moog 058-118, Eaton 6199 tank, 0.3 kg reg/valves [placeholder]
+        "rcs_hardware": 1.984,      # 8x Moog 058-118, NG 80326-1 tank, 0.3 kg reg/valves [placeholder]
         "separation_ring_8in": 0.5, # [placeholder -> rideshare UG]
         "harness_misc": 0.3,        # [placeholder]
     })
