@@ -48,7 +48,7 @@ class Assumptions:
     misalign_deg: float = 0.18      # between ATS (~0.06 deg) and typical upper stage (0.25 deg)
     nozzle_to_cg_m: float = 0.30    # moment arm of misalignment [assumed]
     rcs_arm_m: float = 0.15         # RCS thruster moment arm [assumed]
-    rcs_isp: float = 65.0           # s, nitrogen cold gas [assumed]
+    rcs_isp: float = 57.0           # s, Moog 058-118 datasheet
     rcs_margin: float = 2.0         # factor on burn-control impulse [proposed]
 
     # Masses [kg]
@@ -57,7 +57,7 @@ class Assumptions:
         "deployer_ISIPOD_3U": 2.0,  # ISIPOD datasheet
         "thrust_structure": 0.8,    # [placeholder -> P4]
         "avionics_power_acs": 1.0,  # [placeholder]
-        "rcs_hardware": 0.8,        # tank, valves, 4+ thrusters [placeholder]
+        "rcs_hardware": 1.984,        # 8x Moog 058-118, Eaton 6199 tank, 0.3 kg reg/valves [placeholder]
         "separation_ring_8in": 0.5, # [placeholder -> rideshare UG]
         "harness_misc": 0.3,        # [placeholder]
     })
